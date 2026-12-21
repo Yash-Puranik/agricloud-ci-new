@@ -35,6 +35,7 @@ jobs:
         run: npm install --global vercel
 
       - name: Pull Vercel configuration
+
         working-directory: .
         run: vercel pull --yes --environment=production --token="$VERCEL_TOKEN"
 
